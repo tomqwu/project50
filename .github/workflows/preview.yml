@@ -55,7 +55,7 @@ jobs:
     environment:
       name: preview
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       # No --prod: this creates a unique preview deployment URL per PR/commit.
       - name: Deploy to Vercel (preview)
         id: vercel
