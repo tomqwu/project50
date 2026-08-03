@@ -95,9 +95,9 @@ jobs:
       # Production database — provided as a secret.
       DATABASE_URL: ${{ secrets.DATABASE_URL }}
     steps:
-      - uses: actions/checkout@v6
-      - uses: pnpm/action-setup@v6
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6.0.9
+      - uses: actions/setup-node@v7
         with: { node-version: 20, cache: pnpm }
       - run: pnpm install --frozen-lockfile
       # Generate the client, then apply migrations against the prod DB.
@@ -126,7 +126,7 @@ jobs:
     environment:
       name: production
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       # amondnet/vercel-action builds on Vercel and promotes to production.
       # `--prod` is passed via vercel-args. Build env (DATABASE_URL, AUTH_SECRET,
       # S3_*, etc.) is configured in the Vercel project settings, not here.

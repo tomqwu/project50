@@ -114,7 +114,7 @@ jobs:
       BACKUP_CONTAINER: ${{ secrets.BACKUP_CONTAINER }}
       BACKUP_RETENTION_DAYS: ${{ secrets.BACKUP_RETENTION_DAYS }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       # Azure login (federated OIDC) — REQUIRED: the script reads the admin conn
       # string from Key Vault and uploads to Blob with --auth-mode login, both of
       # which need an authenticated `az`. The preflight gate guarantees these
