@@ -41,12 +41,12 @@ jobs:
       S3_BUCKET: project50-media
       RECAP_FAKE: "1"
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           # Check out the dispatched branch with write-back token so we can push.
           ref: ${{ github.ref }}
       - uses: pnpm/action-setup@v6
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with: { node-version: 20, cache: pnpm }
       - run: pnpm install --frozen-lockfile
       - name: Start MinIO
