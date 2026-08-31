@@ -10,16 +10,16 @@
     "render:sample": "npx tsx scripts/render-sample.mjs"
   },
   "dependencies": {
-    "@remotion/bundler": "4.0.471",
-    "@remotion/renderer": "4.0.471",
+    "@remotion/bundler": "4.0.518",
+    "@remotion/renderer": "4.0.518",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "remotion": "4.0.471"
+    "remotion": "4.0.518"
   },
   "devDependencies": {
     "@project50/config": "workspace:*",
     "@testing-library/jest-dom": "^6.5.0",
-    "@testing-library/react": "^16.0.0",
+    "@testing-library/react": "^16.3.3",
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.0",
     "jsdom": "^25.0.0"

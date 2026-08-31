@@ -9,7 +9,7 @@
   "devDependencies": {
     "@project50/config": "workspace:*",
     "@testing-library/jest-dom": "^6.5.0",
-    "@testing-library/react": "^16.0.0",
+    "@testing-library/react": "^16.3.3",
     "@types/react": "^18.3.0",
     "jsdom": "^25.0.0"
   }
